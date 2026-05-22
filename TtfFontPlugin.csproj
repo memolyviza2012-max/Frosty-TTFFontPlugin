@@ -1,0 +1,39 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>TtfFontPlugin</AssemblyName>
+    <RootNamespace>TtfFontPlugin</RootNamespace>
+    <OutputType>Library</OutputType>
+    <LangVersion>7.3</LangVersion>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <!-- References to Frosty SDK DLLs (located in the FrostyEditor directory) -->
+  <ItemGroup>
+    <Reference Include="FrostySdk">
+      <HintPath>..\FrostyEditor\FrostyEditor\FrostySdk.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="FrostyCore">
+      <HintPath>..\FrostyEditor\FrostyEditor\FrostyCore.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="FrostyControls">
+      <HintPath>..\FrostyEditor\FrostyEditor\FrostyControls.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="FrostyHash">
+      <HintPath>..\FrostyEditor\FrostyEditor\FrostyHash.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- WPF references for MessageBox, ImageSource etc. -->
+  <ItemGroup>
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+    <Reference Include="WindowsBase" />
+    <Reference Include="System.Xaml" />
+  </ItemGroup>
+</Project>

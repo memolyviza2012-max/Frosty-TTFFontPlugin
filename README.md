@@ -1,34 +1,34 @@
-# Frosty TTF Font Import/Export Plugin 🇹🇭
+# Frosty TTF Font Import/Export Plugin
 
-**Frosty TTF Font Import/Export Plugin** เป็นปลั๊กอินส่วนขยายสำหรับ **Frosty Editor** (สำหรับม็อดเกมค่าย EA เช่น Mass Effect: Andromeda, Dragon Age: Inquisition, FIFA, Star Wars Battlefront) ที่พัฒนามาเพื่อช่วยเหลือชาวม็อดเดอร์ในการ **Import (นำเข้า)** และ **Export (ส่งออก)** ไฟล์ฟอนต์ `.ttf` ได้โดยตรงผ่านหน้าต่างจัดการ Asset 
+**Frosty TTF Font Import/Export Plugin** is an extension for **Frosty Editor** (a modding tool for EA games utilizing the Frostbite Engine, such as Mass Effect: Andromeda, Dragon Age: Inquisition, FIFA, and Star Wars Battlefront). This plugin was developed to help modders easily **Import** and **Export** `.ttf` font files directly from the asset manager interface.
 
-ปลั๊กอินตัวนี้ถูกสร้างขึ้นมาเพื่ออุดช่องโหว่ของโปรแกรม Frosty Editor ต้นฉบับ ซึ่งปกติแล้วจะไม่เปิดโอกาสให้ม็อดเดอร์แก้ไขหรือเปลี่ยนไฟล์ฟอนต์ต้นฉบับได้ง่ายๆ ทำให้การทำม็อดแปลภาษาไทย (หรือภาษาอื่นๆ ที่ต้องการฟอนต์เฉพาะ) เป็นเรื่องยาก 
+This plugin bridges a gap in the original Frosty Editor, which generally does not provide an easy, built-in way to extract or replace native `.ttf` font assets. Whether you are creating localization mods (like Thai, Arabic, or custom languages) or simply want to change the aesthetic font of the game, this plugin gives you full control.
 
-ด้วยปลั๊กอินนี้ คุณจะสามารถดึงไฟล์ฟอนต์ออกจากเกม และยัดไฟล์ฟอนต์ภาษาไทยของคุณกลับเข้าไปในเกมได้อย่างง่ายดาย!
+With this tool, you can seamlessly extract *any* font hidden within the game files and inject your own custom fonts back into the game!
 
 ---
 
-## 🛠️ โปรแกรมหลักที่จำเป็นต้องใช้ (Requirements)
-1. **[Frosty Editor](https://frostytoolsuite.com/)** (แนะนำเวอร์ชันล่าสุด หรือเวอร์ชัน 1.0.6.3 ขึ้นไป) - เป็นเครื่องมือหลักในการเปิดและแก้ไขไฟล์เกมของค่าย EA (Frostbite Engine)
-2. **ตัวเกมค่าย EA ที่ใช้ Frostbite Engine** เช่น Mass Effect: Andromeda, Dragon Age, FIFA
+## 🛠️ Requirements
+1. **[Frosty Editor](https://frostytoolsuite.com/)** (Version 1.0.6.3 or newer is recommended) - The core tool for opening and modifying Frostbite Engine games.
+2. Any EA game running on the **Frostbite Engine** that uses `UITtfFontFamilyAsset` (e.g., Mass Effect: Andromeda, Dragon Age, FIFA, etc.).
 
-## ✨ ฟีเจอร์หลัก (Features)
-- **Export TTF:** คลิกขวาที่ไฟล์ `UITtfFontFamilyAsset` ใน Frosty Editor แล้วเลือกเมนู **Export to TTF** เพื่อดึงฟอนต์ที่ซ่อนอยู่ในเกมออกมาเป็นไฟล์ `.ttf`
-- **Import TTF:** คลิกขวาที่ไฟล์ `UITtfFontFamilyAsset` เดิม แล้วเลือกเมนู **Import from TTF** เพื่อนำไฟล์ฟอนต์ที่คุณดัดแปลง (เช่น ฟอนต์ภาษาไทย) ใส่กลับเข้าไปทับของเดิม
+## ✨ Features
+- **Export TTF:** Right-click on any `UITtfFontFamilyAsset` inside Frosty Editor and select **Export to TTF** to extract the raw font file.
+- **Import TTF:** Right-click on the same `UITtfFontFamilyAsset` and select **Import from TTF** to inject your modified or custom font file into the game.
 
-## 🚀 วิธีติดตั้งปลั๊กอิน (Installation)
-1. ดาวน์โหลดไฟล์ `TtfFontPlugin.dll` จากหน้า Releases (หรือนำ Source Code ไปคอมไพล์เอง)
-2. นำไฟล์ `TtfFontPlugin.dll` ไปวางไว้ในโฟลเดอร์ `Plugins` ที่อยู่ในไดเรกทอรีเดียวกันกับโปรแกรม `FrostyEditor.exe`
-3. เปิดโปรแกรม Frosty Editor ขึ้นมา ปลั๊กอินจะถูกโหลดโดยอัตโนมัติ
+## 🚀 Installation
+1. Download the `TtfFontPlugin.dll` from the Releases page (or compile the source code yourself).
+2. Place the `TtfFontPlugin.dll` file inside the `Plugins` folder located in your Frosty Editor directory.
+3. Launch Frosty Editor. The plugin will be loaded automatically.
 
-## 🎮 วิธีใช้งาน (How to Use)
-1. เปิด Frosty Editor และโหลดโปรเจกต์เกมของคุณ
-2. ค้นหาไฟล์ Asset ประเภทฟอนต์ (มักจะอยู่ในโฟลเดอร์ `UI` หรือใช้ช่อง Search พิมพ์หาคำว่า `font`)
-3. มองหาไฟล์ที่มีนามสกุล/ประเภทเป็น `UITtfFontFamilyAsset`
-4. **คลิกขวา** ที่ไฟล์นั้น คุณจะเห็นเมนูใหม่เพิ่มขึ้นมา 2 อัน คือ:
+## 🎮 How to Use
+1. Open Frosty Editor and load your game project.
+2. Locate a font asset (typically found inside `UI` folders, or you can search for `font`).
+3. Look for files with the type `UITtfFontFamilyAsset`.
+4. **Right-click** on the asset. You will see two new context menu options:
    - `Export to TTF...`
    - `Import from TTF...`
-5. จัดการเปลี่ยนฟอนต์ตามใจชอบ แล้วกด Save Project และ Launch เกมเพื่อดูผลลัพธ์ได้เลย!
+5. Replace the font as desired, save your project, and launch the game to see the results!
 
 ---
 *Created for the Modding Community. Special thanks to the Frosty Tool Suite developers.*
